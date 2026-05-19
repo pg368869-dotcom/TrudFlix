@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trudflix</title>
+    
+  
+</head>
+<body>
+
+    <div class="header">
+        <h1>Trudflix Filmes GRATIS...</h1>
+
+        <!-- Botão de clarear o site (novo) -->
+        <button id="theme-toggle" class="theme-toggle" title="Alternar entre modo claro e escuro">☀️</button>
+
+        <!-- Barra de pesquisa -->
+        <div class="search-container">
+            <input type="text" id="search" placeholder="🔎 Buscar filme por nome...">
+        </div>
+
+        <!-- Botões de categorias -->
+        <div class="category-buttons">
+            <button class="category-btn active" data-category="all">Todos</button>
+            <button class="category-btn" data-category="drama">Drama</button>
+            <button class="category-btn" data-category="crime">Crime / Ação</button>
+            <button class="category-btn" data-category="fantasia">Fantasia / Aventura</button>
+            <button class="category-btn" data-category="ficcao">Ficção Científica</button>
+            <button class="category-btn" data-category="western">Western</button>
+        </div>
+    </div>
+
+    <div class="container" id="container">
+
+        <!-- Todos os cards permanecem iguais (só mudei o caminho das imagens para /) -->
+        <!-- 1 -->
+        <div class="card-filme" data-category="drama">
+            <img src="Imagens/Um Sonho de Liberdade.jpg" alt="Um Sonho de Liberdade" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Um Sonho de Liberdade</h2>
+                <div class="ano-duracao"><span>1994</span> <span>142 min</span></div>
+                <div class="info">
+                    <span class="genero">Drama</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 9.3/10</div>
+                </div>
+                <p class="descricao">Um banqueiro inocente é condenado à prisão perpétua e planeja uma fuga épica enquanto forma uma amizade improvável.</p>
+                <a href="https://www.imdb.com/title/tt0111161/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="card-filme" data-category="crime">
+            <img src="Imagens/O Poderoso Chefão.png" alt="O Poderoso Chefão" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">O Poderoso Chefão</h2>
+                <div class="ano-duracao"><span>1972</span> <span>175 min</span></div>
+                <div class="info">
+                    <span class="genero">Drama / Crime</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 9.2/10</div>
+                </div>
+                <p class="descricao">A família mafiosa Corleone enfrenta intrigas e sucessão de poder em Nova York.</p>
+                <a href="https://www.imdb.com/title/tt0068646/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="card-filme" data-category="crime">
+            <img src="Imagens/Batman.png" alt="Batman: O Cavaleiro das Trevas" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Batman: O Cavaleiro das Trevas</h2>
+                <div class="ano-duracao"><span>2008</span> <span>152 min</span></div>
+                <div class="info">
+                    <span class="genero">Ação / Crime</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 9.0/10</div>
+                </div>
+                <p class="descricao">Batman enfrenta o Coringa em uma batalha pelo caos em Gotham.</p>
+                <a href="https://www.imdb.com/title/tt0468569/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="card-filme" data-category="crime">
+            <img src="Imagens/O Poderoso Chefão 2.jpg" alt="O Poderoso Chefão II" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">O Poderoso Chefão II</h2>
+                <div class="ano-duracao"><span>1974</span> <span>202 min</span></div>
+                <div class="info">
+                    <span class="genero">Drama / Crime</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 9.0/10</div>
+                </div>
+                <p class="descricao">Paralela entre a ascensão de Michael e a juventude de Vito Corleone.</p>
+                <a href="https://www.imdb.com/title/tt0071562/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="card-filme" data-category="drama">
+            <img src="Imagens/12 Homens e uma sentença.jpg" alt="12 Homens e uma Sentença" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">12 Homens e uma Sentença</h2>
+                <div class="ano-duracao"><span>1957</span> <span>96 min</span></div>
+                <div class="info">
+                    <span class="genero">Drama</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 9.0/10</div>
+                </div>
+                <p class="descricao">Doze jurados debatem o veredicto de um caso de assassinato em uma sala fechada.</p>
+                <a href="https://www.imdb.com/title/tt0050083/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="card-filme" data-category="drama">
+            <img src="Imagens/Schindlers_List_1993.webp" alt="A Lista de Schindler" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">A Lista de Schindler</h2>
+                <div class="ano-duracao"><span>1993</span> <span>195 min</span></div>
+                <div class="info">
+                    <span class="genero">Drama / História</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 9.0/10</div>
+                </div>
+                <p class="descricao">Um empresário alemão salva judeus durante o Holocausto.</p>
+                <a href="https://www.imdb.com/title/tt0108052/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="card-filme" data-category="fantasia">
+            <img src="https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg" alt="O Senhor dos Anéis: O Retorno do Rei" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">O Senhor dos Anéis: O Retorno do Rei</h2>
+                <div class="ano-duracao"><span>2003</span> <span>201 min</span></div>
+                <div class="info">
+                    <span class="genero">Fantasia / Aventura</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 9.0/10</div>
+                </div>
+                <p class="descricao">A batalha final contra Sauron e a destruição do Anel.</p>
+                <a href="https://www.imdb.com/title/tt0167260/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="card-filme" data-category="crime">
+            <img src="Imagens/unnamed.jpg" alt="Pulp Fiction" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Pulp Fiction: Tempo de Violência</h2>
+                <div class="ano-duracao"><span>1994</span> <span>154 min</span></div>
+                <div class="info">
+                    <span class="genero">Crime / Drama</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.9/10</div>
+                </div>
+                <p class="descricao">Histórias interligadas de criminosos em Los Angeles.</p>
+                <a href="https://www.imdb.com/title/tt0110912/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="card-filme" data-category="western">
+            <img src="Imagens/Três homens em conflito.jpg" alt="Três Homens em Conflito" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Três Homens em Conflito</h2>
+                <div class="ano-duracao"><span>1966</span> <span>161 min</span></div>
+                <div class="info">
+                    <span class="genero">Western</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.8/10</div>
+                </div>
+                <p class="descricao">Caça a um tesouro durante a Guerra Civil Americana.</p>
+                <a href="https://www.imdb.com/title/tt0060196/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="card-filme" data-category="fantasia">
+            <img src="https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg" alt="O Senhor dos Anéis: A Sociedade do Anel" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">O Senhor dos Anéis: A Sociedade do Anel</h2>
+                <div class="ano-duracao"><span>2001</span> <span>178 min</span></div>
+                <div class="info">
+                    <span class="genero">Fantasia / Aventura</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.9/10</div>
+                </div>
+                <p class="descricao">Frodo inicia a jornada para destruir o Um Anel.</p>
+                <a href="https://www.imdb.com/title/tt0120737/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 11 -->
+        <div class="card-filme" data-category="drama">
+            <img src="Imagens/Forrest.jpg" alt="Forrest Gump" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Forrest Gump</h2>
+                <div class="ano-duracao"><span>1994</span> <span>142 min</span></div>
+                <div class="info">
+                    <span class="genero">Drama / Romance</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.8/10</div>
+                </div>
+                <p class="descricao">A vida extraordinária de Forrest através de décadas da história americana.</p>
+                <a href="https://www.imdb.com/title/tt0109830/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 12 -->
+        <div class="card-filme" data-category="ficcao">
+            <img src="Imagens/A origem.jpg" alt="A Origem" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">A Origem</h2>
+                <div class="ano-duracao"><span>2010</span> <span>148 min</span></div>
+                <div class="info">
+                    <span class="genero">Ficção Científica / Ação</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.8/10</div>
+                </div>
+                <p class="descricao">Ladrões invadem sonhos para plantar ou roubar ideias.</p>
+                <a href="https://www.imdb.com/title/tt1375666/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 13 -->
+        <div class="card-filme" data-category="drama">
+            <img src="Imagens/20122166.jpg" alt="Clube da Luta" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Clube da Luta</h2>
+                <div class="ano-duracao"><span>1999</span> <span>139 min</span></div>
+                <div class="info">
+                    <span class="genero">Drama / Thriller</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.8/10</div>
+                </div>
+                <p class="descricao">Um homem cria um clube secreto de lutas que vira revolução.</p>
+                <a href="https://www.imdb.com/title/tt0137523/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 14 -->
+        <div class="card-filme" data-category="fantasia">
+            <img src="Imagens/O Senhor dos Aneis as duas Torres.jpg" alt="O Senhor dos Anéis: As Duas Torres" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">O Senhor dos Anéis: As Duas Torres</h2>
+                <div class="ano-duracao"><span>2002</span> <span>179 min</span></div>
+                <div class="info">
+                    <span class="genero">Fantasia / Aventura</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.8/10</div>
+                </div>
+                <p class="descricao">A sociedade se divide e enfrenta novas ameaças.</p>
+                <a href="https://www.imdb.com/title/tt0167261/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 15 -->
+        <div class="card-filme" data-category="ficcao">
+            <img src="Imagens/Star Wars V.jpg" alt="O Império Contra-Ataca" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Star Wars: Episódio V - O Império Contra-Ataca</h2>
+                <div class="ano-duracao"><span>1980</span> <span>124 min</span></div>
+                <div class="info">
+                    <span class="genero">Ficção Científica / Aventura</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.7/10</div>
+                </div>
+                <p class="descricao">Luke treina com Yoda enquanto Vader persegue os rebeldes.</p>
+                <a href="https://www.imdb.com/title/tt0080684/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 16 -->
+        <div class="card-filme" data-category="ficcao">
+            <img src="Imagens/Matrix.jpg" alt="Matrix" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Matrix</h2>
+                <div class="ano-duracao"><span>1999</span> <span>136 min</span></div>
+                <div class="info">
+                    <span class="genero">Ficção Científica / Ação</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.7/10</div>
+                </div>
+                <p class="descricao">Neo descobre que a realidade é uma simulação.</p>
+                <a href="https://www.imdb.com/title/tt0133093/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 17 -->
+        <div class="card-filme" data-category="ficcao">
+            <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" alt="Interestelar" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Interestelar</h2>
+                <div class="ano-duracao"><span>2014</span> <span>169 min</span></div>
+                <div class="info">
+                    <span class="genero">Ficção Científica / Aventura</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.7/10</div>
+                </div>
+                <p class="descricao">Exploradores viajam por buracos de minhoca para salvar a humanidade.</p>
+                <a href="https://www.imdb.com/title/tt0816692/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 18 -->
+        <div class="card-filme" data-category="crime">
+            <img src="Imagens/Seven Os Sete Crimes Capitais.jpg" alt="Seven" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Seven: Os Sete Crimes Capitais</h2>
+                <div class="ano-duracao"><span>1995</span> <span>127 min</span></div>
+                <div class="info">
+                    <span class="genero">Crime / Thriller</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.6/10</div>
+                </div>
+                <p class="descricao">Detetives caçam um assassino inspirado nos sete pecados.</p>
+                <a href="https://www.imdb.com/title/tt0114369/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 19 -->
+        <div class="card-filme" data-category="crime">
+            <img src="Imagens/Cidade de Deus.jpeg" alt="Cidade de Deus" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">Cidade de Deus</h2>
+                <div class="ano-duracao"><span>2002</span> <span>130 min</span></div>
+                <div class="info">
+                    <span class="genero">Crime / Drama</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.6/10</div>
+                </div>
+                <p class="descricao">A vida nas favelas do Rio através de crime e sobrevivência.</p>
+                <a href="https://www.imdb.com/title/tt0317248/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+        <!-- 20 -->
+        <div class="card-filme" data-category="drama">
+            <img src="Imagens/A Vida É Bela.png" alt="A Vida é Bela" class="poster">
+            <div class="conteudo">
+                <h2 class="titulo">A Vida é Bela</h2>
+                <div class="ano-duracao"><span>1997</span> <span>116 min</span></div>
+                <div class="info">
+                    <span class="genero">Drama / Comédia</span>
+                    <div class="avaliacao"><i class="fa-solid fa-star"></i> 8.6/10</div>
+                </div>
+                <p class="descricao">Um pai protege o filho com humor em um campo de concentração.</p>
+                <a href="https://www.imdb.com/title/tt0118799/" target="_blank" class="botao">Ver no IMDb</a>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // === Filtro de busca e categorias (mantido igual) ===
+        const searchInput = document.getElementById('search');
+        const categoryButtons = document.querySelectorAll('.category-btn');
+        const cards = document.querySelectorAll('.card-filme');
+
+        function filterCards() {
+            const searchTerm = searchInput.value.toLowerCase().trim();
+            const activeCategory = document.querySelector('.category-btn.active').dataset.category;
+
+            cards.forEach(card => {
+                const title = card.querySelector('.titulo').textContent.toLowerCase();
+                const cardCategory = card.dataset.category;
+
+                const matchesSearch = title.includes(searchTerm);
+                const matchesCategory = (activeCategory === 'all' || cardCategory === activeCategory);
+
+                card.style.display = (matchesSearch && matchesCategory) ? 'flex' : 'none';
+            });
+        }
+
+        searchInput.addEventListener('keyup', filterCards);
+
+        categoryButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                categoryButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                filterCards();
+            });
+        });
+
+        // === NOVO: Botão de clarear o site (Modo Claro / Escuro) ===
+        const themeToggle = document.getElementById('theme-toggle');
+
+        function applyTheme() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'light') {
+                document.body.classList.add('light-mode');
+                themeToggle.textContent = '🌙';
+            } else {
+                document.body.classList.remove('light-mode');
+                themeToggle.textContent = '☀️';
+            }
+        }
+
+        themeToggle.addEventListener('click', () => {
+            const isLight = document.body.classList.toggle('light-mode');
+            themeToggle.textContent = isLight ? '🌙' : '☀️';
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        });
+
+        // Inicia com o tema salvo (ou escuro por padrão)
+        applyTheme();
+
+        // Inicia com todos os cards visíveis
+        filterCards();
+    </script>
+
+</body>
+</html>
